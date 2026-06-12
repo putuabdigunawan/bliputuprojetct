@@ -1,0 +1,29 @@
+---
+export interface Props {
+  title: string;
+  category?: string;
+  date?: string;
+  imageUrl: string;
+  isLarge?: boolean;
+  author?: string;
+}
+
+const { title, category, date, imageUrl, isLarge = false, author } = Astro.props;
+---
+
+<article class="flex flex-col group">
+  <div class="overflow-hidden rounded-lg mb-4 aspect-video">
+    <img src={imageUrl} alt={title} class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
+  </div>
+  <div class="flex flex-col">
+    {category && <span class="badge self-start">{category}</span>}
+    <h3 class={`font-bold leading-snug mt-2 line-clamp-2 transition-colors group-hover:text-primary ${isLarge ? 'text-2xl' : 'text-lg'}`}>
+      <a href="#">{title}</a>
+    </h3>
+    <div class="flex items-center text-text-muted text-xs mt-4">
+      {author && <span>{author}</span>}
+      {author && date && <span class="mx-2">•</span>}
+      {date && <span>{date}</span>}
+    </div>
+  </div>
+</article>

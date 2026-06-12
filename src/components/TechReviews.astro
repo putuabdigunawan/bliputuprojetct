@@ -1,0 +1,43 @@
+---
+import SectionHeader from './SectionHeader.astro';
+import ArticleCard from './ArticleCard.astro';
+import Sidebar from './Sidebar.astro';
+---
+
+<section class="mt-8 mb-12">
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <div class="md:col-span-2">
+      <SectionHeader title="Tech Reviews" linkText="View all Tech Reviews" />
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-8">
+        <ArticleCard 
+          category="SOFTWARE"
+          title="Running macOS and Windows 10 on the Same Computer"
+          date="September 24, 2024"
+          imageUrl="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80"
+        />
+        <ArticleCard 
+          category="GAMES"
+          title="Apple opens another megastore in China amidst slower tech adoption"
+          date="September 24, 2024"
+          imageUrl="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=600&q=80"
+        />
+        <ArticleCard 
+          category="TECHNOLOGY"
+          title="The 'Sounds' of Space as NASA's Cassini Dives for Saturn"
+          date="September 24, 2024"
+          imageUrl="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80"
+        />
+        <ArticleCard 
+          category="APP"
+          title="Retro 8-Bit Game Console You Might Want to Watch at New York"
+          date="September 24, 2024"
+          imageUrl="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=600&q=80"
+        />
+      </div>
+    </div>
+    
+    <div class="md:col-span-1">
+      <Sidebar />
+    </div>
+  </div>
+</section>

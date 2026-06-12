@@ -1,0 +1,122 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import EditorsPick from '../components/EditorsPick.astro';
+import TechReviews from '../components/TechReviews.astro';
+import PodcastBanner from '../components/PodcastBanner.astro';
+import MustRead from '../components/MustRead.astro';
+import CategoryGrid from '../components/CategoryGrid.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="abdicux - Tech News">
+  <Header />
+  
+  <main class="max-w-[1200px] mx-auto px-4">
+    <Hero />
+    <EditorsPick />
+    <TechReviews />
+    <PodcastBanner />
+    <MustRead />
+    
+    <!-- Technology Section -->
+    <CategoryGrid title="Technology" linkText="View all Technology" columns={3}>
+      <ArticleCard 
+        title="Scientists Finding Under Dogs, March Against Trump Policies"
+        date="September 24, 2024"
+        author="John Doe"
+        imageUrl="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80"
+      />
+      <ArticleCard 
+        title="Apple opens another megastore in China amidst slower tech adoption"
+        date="September 24, 2024"
+        author="John Doe"
+        imageUrl="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=600&q=80"
+      />
+      <ArticleCard 
+        title="The 'Sounds' of Space as NASA's Cassini Dives for Saturn"
+        date="September 24, 2024"
+        author="John Doe"
+        imageUrl="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80"
+      />
+    </CategoryGrid>
+
+    <!-- Gadgets and Software Section side by side -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8 mb-12">
+      <div>
+        <CategoryGrid title="Gadgets" linkText="View all Gadgets" columns={2}>
+          <ArticleCard 
+            title="Sega Genesis Mini is for retro gamers"
+            date="September 24, 2024"
+            imageUrl="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=600&q=80"
+          />
+          <ArticleCard 
+            title="Retro 8-Bit Game Console"
+            date="September 24, 2024"
+            imageUrl="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=80"
+          />
+        </CategoryGrid>
+      </div>
+      <div>
+        <CategoryGrid title="Software" linkText="View all Software" columns={2}>
+          <ArticleCard 
+            title="Why You Shouldn't Walk in overshoes"
+            date="September 24, 2024"
+            imageUrl="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=600&q=80"
+          />
+          <ArticleCard 
+            title="Brave CEO out to cure world's problems"
+            date="September 24, 2024"
+            imageUrl="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80"
+          />
+        </CategoryGrid>
+      </div>
+    </div>
+
+    <!-- Ad banner -->
+    <div class="my-12 rounded-xl overflow-hidden bg-gradient-to-r from-indigo-500 to-blue-500 text-white p-6 md:p-8 flex flex-col md:flex-row justify-between items-center gap-6 shadow-md">
+      <div class="flex items-center gap-6">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=100&h=100&q=80" alt="Earn 25%" class="rounded-lg w-16 h-16 object-cover shadow-sm" />
+        <h3 class="text-xl md:text-2xl font-bold leading-tight">Earn 25% recurring commission on your referrals.</h3>
+      </div>
+      <button class="btn btn-outline border-white/50 text-white hover:bg-white/10 whitespace-nowrap">View details</button>
+    </div>
+
+    <!-- Games Section -->
+    <CategoryGrid title="Games" linkText="View all Games" columns={2}>
+      <ArticleCard 
+        title="A Genetic Oddity May Give Octopuses and Squids Their Smarts"
+        isLarge={true}
+        imageUrl="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80"
+      />
+      <ArticleCard 
+        title="After Badges Basics Entire New Business, Scientists Go to the Tape"
+        isLarge={true}
+        imageUrl="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=800&q=80"
+      />
+    </CategoryGrid>
+
+    <!-- Apps Section -->
+    <CategoryGrid title="Apps" linkText="View all Apps" columns={3}>
+      <ArticleCard 
+        title="Retro Polaroid, Kodak presents for running machines, Mac or 10"
+        date="September 24, 2024"
+        imageUrl="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=600&q=80"
+      />
+      <ArticleCard 
+        title="Protect! App Store from NASA spacecrash, but takes control"
+        date="September 24, 2024"
+        imageUrl="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=600&q=80"
+      />
+      <ArticleCard 
+        title="Amazon's Ice Reveals Earth's accreting mass secrets"
+        date="September 24, 2024"
+        imageUrl="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=600&q=80"
+      />
+    </CategoryGrid>
+  </main>
+  
+  <Footer />
+</Layout>
